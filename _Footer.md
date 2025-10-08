@@ -1,0 +1,1 @@
+[tekin uc](https://github.com/abdurazoqov-edits/Tekin-uc.wiki.git)
